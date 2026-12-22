@@ -1,0 +1,359 @@
+{
+  "name": "seinfra_quadro-horarios-programado-onibus-metropolitano",
+  "owner_org": "secretaria-de-estado-de-infraestrutura-e-mobilidade-de-minas-gerais-seinfra",
+  "profile": "data-package",
+  "resources": [
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), janeiro de 2026: 247.510 partidas programadas de 625 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-01",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-01.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Janeiro 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), fevereiro de 2026: 228.582 partidas programadas de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-02",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-02.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Fevereiro 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), março de 2026: 271.547 partidas programadas de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-03",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-03.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Março 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), abril de 2026: 244.481 partidas programadas de 623 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-04",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-04.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Abril 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), maio de 2026: 254.933 partidas programadas de 623 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-05",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-05.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Maio 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), junho de 2026: 250.824 partidas programadas de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-06",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-06.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Junho 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), julho de 2026: 262.071 partidas programadas de 618 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-07",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-07.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Julho 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), agosto de 2026: 259.773 partidas programadas de 623 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-08",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-08.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Agosto 2026"
+    },
+    {
+      "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), setembro de 2026: 254.773 partidas programadas de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "quadro-horarios-programado-onibus-metropolitano_2026-09",
+      "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-09.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "data_referencia",
+            "type": "date"
+          },
+          {
+            "name": "tipo_dia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "pc",
+            "type": "integer"
+          },
+          {
+            "name": "horario_partida",
+            "type": "time",
+            "format": "%H:%M"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Setembro 2026"
+    }
+  ],
+  "title": "Quadro de Horários Programado – Ônibus Metropolitano"
+}
