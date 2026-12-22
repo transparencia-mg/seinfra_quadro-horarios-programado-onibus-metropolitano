@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 73.785,
+  "time": 76.943,
   "errors": [],
   "tasks": [
     {
@@ -49,7 +49,7 @@
           "rows": 247510
         }
       },
-      "time": 8.293,
+      "time": 7.516,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -123,7 +123,7 @@
           "rows": 228582
         }
       },
-      "time": 7.557,
+      "time": 6.928,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -197,7 +197,7 @@
           "rows": 271547
         }
       },
-      "time": 8.752,
+      "time": 8.232,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -271,7 +271,7 @@
           "rows": 244481
         }
       },
-      "time": 7.904,
+      "time": 7.397,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -345,7 +345,7 @@
           "rows": 254933
         }
       },
-      "time": 8.288,
+      "time": 7.781,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -419,7 +419,7 @@
           "rows": 250824
         }
       },
-      "time": 7.981,
+      "time": 7.657,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -493,7 +493,7 @@
           "rows": 262071
         }
       },
-      "time": 8.376,
+      "time": 7.907,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -567,7 +567,7 @@
           "rows": 259773
         }
       },
-      "time": 8.334,
+      "time": 7.914,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -641,7 +641,81 @@
           "rows": 254773
         }
       },
-      "time": 8.216,
+      "time": 7.825,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), outubro de 2026: 253.516 partidas programadas de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "quadro-horarios-programado-onibus-metropolitano_2026-10",
+        "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-10.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "data_referencia",
+              "type": "date"
+            },
+            {
+              "name": "tipo_dia",
+              "type": "string"
+            },
+            {
+              "name": "cod_linha",
+              "type": "string"
+            },
+            {
+              "name": "pc",
+              "type": "integer"
+            },
+            {
+              "name": "horario_partida",
+              "type": "time",
+              "format": "%H:%M"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Outubro 2026",
+        "stats": {
+          "hash": "cdd316acbf0268303a16c5f03f6aaa23",
+          "bytes": 8880141,
+          "fields": 5,
+          "rows": 253516
+        }
+      },
+      "time": 7.713,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -672,7 +746,7 @@
   ],
   "stats": {
     "errors": 0,
-    "tasks": 9
+    "tasks": 10
   },
   "valid": true
 }
