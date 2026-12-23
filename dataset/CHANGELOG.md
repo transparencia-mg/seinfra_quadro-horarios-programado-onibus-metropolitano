@@ -3,6 +3,10 @@
 Documentação das principais alterações deste repositório.
 Baseado na filosofia [Mantenha um Changelog](https://keepachangelog.com/pt-BR/1.0.0/).
 
+### [1.2.0] - 2026-12-23
+
+- Incluído o recurso `quadro-horarios-programado-onibus-metropolitano_2026-11` (Novembro 2026): 238.405 partidas programadas, 622 linhas.
+
 ### [1.1.0] - 2026-12-22
 
 - Incluído o recurso `quadro-horarios-programado-onibus-metropolitano_2026-10` (Outubro 2026): 253.516 partidas programadas, 622 linhas.

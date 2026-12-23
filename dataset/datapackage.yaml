@@ -272,4 +272,31 @@ resources:
           format: '%H:%M'
     scheme: file
     title: Outubro 2026
+  - description: 'Quadro de horários programado do transporte metropolitano por ônibus
+      da RMBH (linhas sob gestão da SEINFRA), novembro de 2026: 238.405 partidas programadas
+      de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário
+      de partida. Fonte: Relatório de Viagens do SGTM.'
+    dialect:
+      delimiter: ;
+    encoding: utf-8-sig
+    format: csv
+    hashing: md5
+    name: quadro-horarios-programado-onibus-metropolitano_2026-11
+    path: data/quadro-horarios-programado-onibus-metropolitano_2026-11.csv
+    profile: tabular-data-resource
+    schema:
+      fields:
+        - name: data_referencia
+          type: date
+        - name: tipo_dia
+          type: string
+        - name: cod_linha
+          type: string
+        - name: pc
+          type: integer
+        - name: horario_partida
+          type: time
+          format: '%H:%M'
+    scheme: file
+    title: Novembro 2026
 title: Quadro de Horários Programado – Ônibus Metropolitano
