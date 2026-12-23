@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 76.943,
+  "time": 91.128,
   "errors": [],
   "tasks": [
     {
@@ -49,7 +49,7 @@
           "rows": 247510
         }
       },
-      "time": 7.516,
+      "time": 8.2,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -123,7 +123,7 @@
           "rows": 228582
         }
       },
-      "time": 6.928,
+      "time": 7.513,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -197,7 +197,7 @@
           "rows": 271547
         }
       },
-      "time": 8.232,
+      "time": 8.96,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -271,7 +271,7 @@
           "rows": 244481
         }
       },
-      "time": 7.397,
+      "time": 8.045,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -345,7 +345,7 @@
           "rows": 254933
         }
       },
-      "time": 7.781,
+      "time": 8.467,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -419,7 +419,7 @@
           "rows": 250824
         }
       },
-      "time": 7.657,
+      "time": 8.163,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -493,7 +493,7 @@
           "rows": 262071
         }
       },
-      "time": 7.907,
+      "time": 8.71,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -567,7 +567,7 @@
           "rows": 259773
         }
       },
-      "time": 7.914,
+      "time": 8.525,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -641,7 +641,7 @@
           "rows": 254773
         }
       },
-      "time": 7.825,
+      "time": 8.354,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -715,7 +715,81 @@
           "rows": 253516
         }
       },
-      "time": 7.713,
+      "time": 8.239,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Quadro de horários programado do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), novembro de 2026: 238.405 partidas programadas de 622 linhas, com data, tipo de dia, linha, ponto de controle (PC) e horário de partida. Fonte: Relatório de Viagens do SGTM.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "quadro-horarios-programado-onibus-metropolitano_2026-11",
+        "path": "data/quadro-horarios-programado-onibus-metropolitano_2026-11.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "data_referencia",
+              "type": "date"
+            },
+            {
+              "name": "tipo_dia",
+              "type": "string"
+            },
+            {
+              "name": "cod_linha",
+              "type": "string"
+            },
+            {
+              "name": "pc",
+              "type": "integer"
+            },
+            {
+              "name": "horario_partida",
+              "type": "time",
+              "format": "%H:%M"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Novembro 2026",
+        "stats": {
+          "hash": "402f7c46a521e66ab6e31bb3111b6492",
+          "bytes": 8010430,
+          "fields": 5,
+          "rows": 238405
+        }
+      },
+      "time": 7.852,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -746,7 +820,7 @@
   ],
   "stats": {
     "errors": 0,
-    "tasks": 10
+    "tasks": 11
   },
   "valid": true
 }
